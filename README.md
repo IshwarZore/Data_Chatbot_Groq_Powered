@@ -1,7 +1,7 @@
-# PropertyLoop Data Chatbot - Version 2.1 (Groq-Powered)
+# Conversational Data Analyzer Chatbot - Version 2.1 (Groq-Powered)
 
 ## Overview
-A production-ready Streamlit chatbot using **Groq's LLM API** (`llama-3.3-70b-versatile`) for intelligent question answering. Generates pandas code dynamically to answer ANY question about your CSV data.
+A production-ready Streamlit chatbot using **Groq's LLM API** (`llama-3.3-70b-versatile`) for intelligent question answering. Generates pandas code dynamically to answer ANY question about your structured CSV data.
 
 **Status:** ✅ Production Ready | **Model:** Llama 3.3 70B | **Updated:** January 18, 2026
 

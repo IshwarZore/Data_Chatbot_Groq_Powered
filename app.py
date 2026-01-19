@@ -1,6 +1,6 @@
 """
 Streamlit Chatbot Application
-Local chatbot for PropertyLoop trades and holdings data
+Conversational Data Analyzer Chatbot - Intelligent Q&A for CSV data
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from query_engine import QueryEngine
 
 # Page configuration
 st.set_page_config(
-    page_title="PropertyLoop Chatbot",
+    page_title="Conversational Data Analyzer Chatbot",
     page_icon="💬",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -94,7 +94,7 @@ def main():
     """Main Streamlit app"""
 
     # Title and description
-    st.title("💬 PropertyLoop Data Chatbot")
+    st.title("💬 Conversational Data Analyzer Chatbot")
     st.markdown("""
     Ask questions about your trades and holdings data.
     
@@ -181,7 +181,7 @@ def main():
             st.write(f"  • {fund}")
 
         st.markdown("---")
-        st.caption("PropertyLoop Chatbot v1.0")
+        st.caption("Conversational Data Analyzer Chatbot")
         st.caption("Local • Offline • Data-driven")
 
 
