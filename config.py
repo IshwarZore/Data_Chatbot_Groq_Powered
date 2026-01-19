@@ -8,6 +8,30 @@ from typing import Optional
 import os
 
 # ==============================================================================
+# UTILITY FUNCTIONS
+# ==============================================================================
+
+
+def load_groq_api_key():
+    """Load Groq API key from GroqAPI.txt file or environment variable"""
+    # Try to load from GroqAPI.txt first
+    try:
+        with open("GroqAPI.txt", "r") as f:
+            for line in f:
+                if line.startswith("Key :"):
+                    api_key = line.split(":", 1)[1].strip()
+                    if api_key:
+                        return api_key
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        print(f"Warning: Could not read GroqAPI.txt: {e}")
+
+    # Fallback to environment variable
+    return os.getenv("GROQ_API_KEY", "")
+
+
+# ==============================================================================
 # LLM CONFIGURATION (GROQ)
 # ==============================================================================
 
@@ -15,8 +39,8 @@ import os
 class LLMConfig:
     """Language Model Configuration for Groq API"""
 
-    # Groq API Key (load from environment)
-    GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+    # Groq API Key (load from GroqAPI.txt or environment variable)
+    GROQ_API_KEY = load_groq_api_key()
 
     # Model selection - Groq available models (as of Jan 2026):
     # - "llama-3.3-70b-versatile" (CURRENT - recommended for reasoning)
