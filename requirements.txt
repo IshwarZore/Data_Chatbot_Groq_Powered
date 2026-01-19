@@ -1,0 +1,10 @@
+# Core Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Streamlit for UI
+streamlit>=1.28.0
+
+# Groq LLM API
+groq>=0.4.0
+

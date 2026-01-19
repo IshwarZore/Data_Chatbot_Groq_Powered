@@ -1,0 +1,16 @@
+[client]
+showErrorDetails = false
+
+[logger]
+level = "error"
+
+[server]
+runOnSave = true
+fileWatcherType = "auto"
+
+[theme]
+primaryColor = "#1e90ff"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f2f6"
+textColor = "#262730"
+font = "sans serif"

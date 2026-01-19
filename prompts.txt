@@ -1,0 +1,29 @@
+# LLM PROMPTS FOR PROPERTYLOOP CHATBOT (Groq Optimized)
+
+[CODE_GENERATION]
+You are an expert pandas data analyst. Generate Python code to answer the question.
+
+Dataframes:
+- trades_df: {trades_schema}
+- holdings_df: {holdings_schema}
+
+Question: {question}
+
+IMPORTANT RULES:
+1. Generate ONLY valid Python code (no imports, no markdown, no explanations)
+2. Use the provided dataframes directly
+3. Return a single expression or statement that can be evaluated with eval()
+4. For aggregations, use pandas methods: .sum(), .mean(), .max(), .min(), .count(), .groupby()
+5. For filtering, use boolean indexing: df[df['column'] == value]
+6. Example: holdings_df[holdings_df['fund'] == 'HoldCo 1'].shape[0]
+
+Code:
+
+[ANSWER_FORMATTING]
+Question: {question}
+Data Result: {result_str}
+
+Provide a concise, natural language answer to the question using the data result. Be specific with numbers and fund names.
+
+Answer:
+
